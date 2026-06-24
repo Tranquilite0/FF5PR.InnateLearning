@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35521.163
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D57E7685-E2C9-436D-9D39-192A0EBD7337}") = "FF5PR.InnateLearning", "FF5PR.InnateLearning\FF5PR.InnateLearning.csproj", "{DDE43254-561B-47C5-B7FC-544694186096}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		PublishZip|Any CPU = PublishZip|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DDE43254-561B-47C5-B7FC-544694186096}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDE43254-561B-47C5-B7FC-544694186096}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDE43254-561B-47C5-B7FC-544694186096}.PublishZip|Any CPU.ActiveCfg = PublishZip|Any CPU
+		{DDE43254-561B-47C5-B7FC-544694186096}.PublishZip|Any CPU.Build.0 = PublishZip|Any CPU
+		{DDE43254-561B-47C5-B7FC-544694186096}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDE43254-561B-47C5-B7FC-544694186096}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1445C044-165B-4FCF-8390-91209F7C3ADC}
+	EndGlobalSection
+EndGlobal
